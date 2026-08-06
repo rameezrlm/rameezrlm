@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi 👋, I'm Rameez
 
-<!--
-**rameezrlm/rameezrlm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">MERN Stack Developer | Full Stack Engineer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Enthusiastic full-stack web Developer
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+<div align="left">
+
+<ul>
+  <li>💻 MERN Stack Developer</li>
+  <li>⚡ Building scalable full-stack applications</li>
+  <li>🎯 Focused on React.js, Node.js & MongoDB</li>
+  <li>📚 Currently learning Git and Github</li>
+</ul>
+
+</div>
